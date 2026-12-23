@@ -3,7 +3,7 @@
 
 package:
   name: r-pcadapt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 035a60210cc4afdfafe62c564eb90646273faad1424214b5c6312cf3feab6e70
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
